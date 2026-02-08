@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">NoGo Dating</string>
+    <string name="discover">Discover</string>
+    <string name="matches">Matches</string>
+    <string name="profile">Profile</string>
+    <string name="chat">Chat</string>
+    <string name="like">Like</string>
+    <string name="pass">Pass</string>
+    <string name="super_like">Super Like</string>
+    <string name="its_a_match">It\'s a Match!</string>
+    <string name="send_message">Send Message</string>
+    <string name="keep_swiping">Keep Swiping</string>
+</resources>
